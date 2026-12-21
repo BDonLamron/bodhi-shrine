@@ -1,152 +1,120 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>In Loving Memory of Bodhi 🐾</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1018">
+  <meta name="description" content="A quiet place to remember Bodhi, loved always.">
+  <title>Bodhi — Always Loved 🐾</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
-<body class="theme-serene">
-  <!-- Sparkle and Heart Overlays -->
-  <div id="sparkle-overlay"></div>
-  <div id="heart-overlay"></div>
-  <div class="header" style="position:relative;">
-    <!-- Floating Care Bear Mascot -->
-    <div id="carebear-mascot" style="position:absolute;left:10px;top:-40px;z-index:30;font-size:3em;filter:drop-shadow(0 0 16px #fff6);animation:floatBear 4s ease-in-out infinite alternate;user-select:none;">✨<span style="font-size:1.2em;">🧸</span>✨</div>
-    <h1>In Loving Memory of Bodhi 🐾</h1>
-    <h2>18/12/24</h2>
-    <button id="themeToggle" title="Switch between light and dark themes">🌗 Toggle Theme</button>
-    <button id="muteToggle" title="Mute or unmute background music">🔊 Mute/Unmute Music</button>
-    <button id="fireworksButton" title="Celebrate with fireworks!">🎇 Launch Fireworks</button>
-    <button id="balloonButton" title="Release balloons in Bodhi's memory">🎈 Release Balloons</button>
-    <button id="confettiButton" title="Throw confetti for joy">🎊 Throw Confetti</button>
-    <button id="lanternButton" title="Light lanterns for remembrance">🏮 Light Lanterns</button>
-    <button id="shareButton" title="Share this memorial page">🔗 Share</button>
-    <button id="gardenButton" title="View Bodhi's Garden">🌳 Garden</button>
-  </div>
+<body>
+  <div class="ambient" aria-hidden="true"><span></span><span></span><span></span></div>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Bodhi memorial home"><span class="brand-mark">✦</span><span>BODHI <small>FOREVER IN OUR HEARTS</small></span></a>
+    <nav aria-label="Main navigation">
+      <a href="#story">His story</a><a href="#tributes">Tributes</a><a href="#guestbook">Guestbook</a>
+    </nav>
+    <button class="icon-button" id="themeToggle" type="button" aria-label="Toggle colour theme" title="Toggle theme">☼</button>
+  </header>
 
-  <div class="centerpiece">
-    <img src="assets/bodhi.png" alt="Bodhi" class="bodhi-img" onclick="angelWings()" style="box-shadow:0 0 60px #ffb6e6,0 0 120px #ffe6fa;">
-    <div style="margin-top:10px;font-size:1.5em;color:#ffb6e6;text-shadow:0 0 8px #fff;">🌸 You are loved, Bodhi! 🌸</div>
-  </div>
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="live-dot"></span> A LIFE THAT LEFT PAWPRINTS</div>
+        <h1>Some souls leave<br><em>pawprints</em> forever.</h1>
+        <p class="hero-lead">In loving memory of Bodhi</p>
+        <p class="hero-date">18 December 2024 <span>—</span> Loved beyond words</p>
+        <div class="hero-actions">
+          <a class="button button-gold" href="#tributes">Leave a tribute <span>↗</span></a>
+          <button class="button button-quiet" id="musicToggle" type="button">♫ Play memorial music</button>
+        </div>
+      </div>
+      <div class="portrait-wrap">
+        <div class="portrait-frame">
+          <img src="assets/bodhi.png" alt="A portrait of Bodhi" class="bodhi-img">
+          <span class="portrait-corner corner-tl"></span><span class="portrait-corner corner-br"></span>
+        </div>
+        <div class="portrait-caption"><span>✦</span> OUR GOOD BOY <span>✦</span></div>
+      </div>
+      <div class="hero-bottom"><span>EST. WITH LOVE</span><span class="rule"></span><span>ALWAYS REMEMBERED</span></div>
+    </section>
 
-  <div id="candles" style="border:2px solid #ffe6fa;box-shadow:0 0 24px #ffb6e6;">
-    <h3>Light a Candle 🕯️</h3>
-    <input id="candleName" placeholder="Your name" aria-label="Your name for the candle">
-    <button onclick="lightCandle()" title="Light a candle in Bodhi's memory">🕯️ Light Candle</button>
-    <button id="clearCandles" title="Remove all candles">🗑️ Clear Candles</button>
-    <div id="candleArea"></div>
-  </div>
+    <section class="memory-strip" aria-label="Memorial message">
+      <span>✧</span><p>Not goodbye. Just a little further ahead, until we meet again.</p><span>✧</span>
+    </section>
 
-  <div id="gifts" style="border:2px solid #ffe6fa;box-shadow:0 0 24px #ffb6e6;">
-    <h3>Leave a Gift 🎁 (Click to place a gift)</h3>
-    <button onclick="leaveGift('🌹')" title="Leave a rose">🌹 Rose</button>
-    <button onclick="leaveGift('🦴')" title="Leave a bone">🦴 Bone</button>
-    <button onclick="leaveGift('❤️')" title="Leave a heart">❤️ Heart</button>
-    <button id="clearGifts" title="Remove all gifts">🗑️ Clear Gifts</button>
-  </div>
+    <section class="section story-section" id="story">
+      <div class="section-heading"><div><div class="eyebrow">THE GOOD TIMES</div><h2>A little piece of <em>Bodhi.</em></h2></div><span class="section-index">01 / REMEMBER</span></div>
+      <div class="story-grid">
+        <article class="story-card story-main">
+          <div class="story-icon">🐾</div><h3>More than a dog.<br>A part of the family.</h3>
+          <p>Some companions become part of the shape of our lives. Bodhi was one of those souls — a steady presence, a familiar face, and a source of love that time cannot take away.</p>
+          <p>This page is a place to keep his memory close: the little moments, the big memories, and all the love that remains.</p>
+          <div class="signature">Forever our Bodhi <span>♥</span></div>
+        </article>
+        <aside class="fact-card">
+          <div class="fact-label">IN LOVING MEMORY</div><div class="fact-date">18<span>·</span>12<span>·</span>24</div>
+          <div class="fact-line"></div><p>Once by our side.<br>Always in our hearts.</p><div class="paw-watermark">🐾</div>
+        </aside>
+      </div>
+    </section>
 
-  <div id="guestbook" style="border:2px solid #ffe6fa;box-shadow:0 0 24px #ffb6e6;">
-    <h3>Guestbook 📖</h3>
-    <textarea id="messageInput" placeholder="Leave your message..." aria-label="Guestbook message"></textarea>
-    <button onclick="addMessage()" title="Add your message to the guestbook">Submit</button>
-    <button id="clearMessages" title="Clear all guestbook messages">🗑️ Clear Guestbook</button>
-    <ul id="messages"></ul>
-  </div>
+    <section class="section tribute-section" id="tributes">
+      <div class="section-heading"><div><div class="eyebrow">LEAVE A LITTLE LIGHT</div><h2>The tribute <em>garden.</em></h2></div><span class="section-index">02 / HONOUR</span></div>
+      <p class="section-intro">Leave a candle or a small gift. Each tribute is saved in this browser, so you can return to it on this device.</p>
+      <div class="tribute-grid">
+        <article class="panel candle-panel">
+          <div class="panel-top"><span class="panel-symbol">🕯</span><span class="panel-kicker">A LIGHT FOR BODHI</span></div>
+          <h3>Light a candle</h3><p class="muted">A small light, carrying a lot of love.</p>
+          <form id="candleForm" class="inline-form"><label class="sr-only" for="candleName">Your name</label><input id="candleName" maxlength="32" placeholder="Your name (optional)"><button class="button button-gold" type="submit">Light candle</button></form>
+          <div id="candleArea" class="candle-wall" aria-live="polite"></div>
+          <button class="text-button" id="clearCandles" type="button">Clear candles on this device</button>
+        </article>
+        <article class="panel gift-panel">
+          <div class="panel-top"><span class="panel-symbol">🌹</span><span class="panel-kicker">A GIFT LEFT WITH LOVE</span></div>
+          <h3>Leave a little gift</h3><p class="muted">Choose something for Bodhi's garden.</p>
+          <div class="gift-choices" role="group" aria-label="Choose a gift">
+            <button type="button" data-gift="🌹"><span>🌹</span>Rose</button>
+            <button type="button" data-gift="🦴"><span>🦴</span>Bone</button>
+            <button type="button" data-gift="❤️"><span>❤️</span>Heart</button>
+            <button type="button" data-gift="🌼"><span>🌼</span>Flower</button>
+          </div>
+          <div id="giftArea" class="gift-wall" aria-live="polite"></div>
+          <button class="text-button" id="clearGifts" type="button">Clear gifts on this device</button>
+        </article>
+      </div>
+    </section>
 
-  <div id="music" style="margin-bottom:10px;">
-    <iframe id="musicFrame" width="0" height="0"
-      src="https://www.youtube.com/embed/gPYODbvQgD4?autoplay=1&loop=1&playlist=gPYODbvQgD4"
-      frameborder="0" allow="autoplay; encrypted-media" allowfullscreen title="Background music"></iframe>
-  </div>
+    <section class="section guestbook-section" id="guestbook">
+      <div class="section-heading"><div><div class="eyebrow">WORDS THAT STAY</div><h2>Leave a <em>memory.</em></h2></div><span class="section-index">03 / SHARE</span></div>
+      <div class="guestbook-layout">
+        <div class="guestbook-note"><div class="quote-mark">“</div><p>Love doesn't end. It changes shape, and stays with us.</p><span>— For Bodhi</span></div>
+        <div class="panel guestbook-panel">
+          <form id="messageForm">
+            <label for="messageName">Your name</label><input id="messageName" maxlength="40" placeholder="Name (optional)">
+            <label for="messageInput">Your message</label><textarea id="messageInput" maxlength="500" rows="4" placeholder="Share a favourite memory or leave Bodhi a message…" required></textarea>
+            <div class="form-footer"><span id="charCount">0 / 500</span><button class="button button-gold" type="submit">Sign the guestbook ↗</button></div>
+          </form>
+          <div class="guestbook-divider"><span>MESSAGES LEFT WITH LOVE</span></div>
+          <ul id="messages" class="message-list" aria-live="polite"></ul>
+          <p class="local-note">Guestbook entries are stored locally in this browser. They are not sent to a public server.</p>
+          <button class="text-button" id="clearMessages" type="button">Clear guestbook on this device</button>
+        </div>
+      </div>
+    </section>
 
-  <canvas id="fireworksCanvas" aria-label="Fireworks animation"></canvas>
-  <canvas id="audio-visualizer"></canvas>
+    <section class="closing">
+      <div class="closing-star">✦</div><p>Until we meet again, Bodhi.</p><h2>Good dogs never<br>really leave us.</h2><div class="closing-paws">🐾　🐾　🐾</div>
+    </section>
+  </main>
 
-  <!-- Voxel Garden Modal -->
-  <div id="gardenModal" style="display:none;position:fixed;z-index:200;left:0;top:0;width:100vw;height:100vh;background:rgba(0,0,0,0.85);align-items:center;justify-content:center;">
-    <div style="position:relative;width:90vw;height:90vh;max-width:900px;max-height:700px;margin:auto;display:flex;align-items:center;justify-content:center;">
-      <button id="closeGarden" style="position:absolute;top:20px;right:30px;z-index:10;font-size:2em;background:none;border:none;color:#fff;cursor:pointer;">✖</button>
-      <div id="garden3d" style="width:100%;height:100%;background:transparent;"></div>
-    </div>
-  </div>
-
-  <script src="https://cdn.jsdelivr.net/npm/three@0.153.0/build/three.min.js"></script>
+  <footer class="site-footer"><span>MADE WITH LOVE FOR BODHI</span><span>18.12.24 <b>✦</b> ALWAYS</span><a href="#top">BACK TO TOP ↑</a></footer>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <div id="musicPlayer" class="music-player" aria-hidden="true"></div>
   <script src="script.js"></script>
-  <script>
-  // Garden Modal logic
-  document.getElementById('gardenButton').onclick = function() {
-    document.getElementById('gardenModal').style.display = 'flex';
-    if (!window.gardenLoaded) {
-      window.gardenLoaded = true;
-      // The 3D scene will be initialized by script.js
-      if (window.initGardenScene) window.initGardenScene();
-    }
-  };
-  document.getElementById('closeGarden').onclick = function() {
-    document.getElementById('gardenModal').style.display = 'none';
-  };
-  // Sparkle and Heart overlays
-  function spawnSparkle() {
-    const s = document.createElement('div');
-    s.className = 'sparkle';
-    s.style.left = Math.random()*100 + 'vw';
-    s.style.top = Math.random()*100 + 'vh';
-    document.getElementById('sparkle-overlay').appendChild(s);
-    setTimeout(()=>s.remove(), 4000+Math.random()*2000);
-  }
-  setInterval(spawnSparkle, 400);
-  function spawnHeart() {
-    const h = document.createElement('div');
-    h.className = 'floating-heart';
-    h.style.left = Math.random()*100 + 'vw';
-    h.style.top = (80+Math.random()*10) + 'vh';
-    h.innerHTML = ['💖','💕','💗','💓','💞','💝'][Math.floor(Math.random()*6)];
-    document.getElementById('heart-overlay').appendChild(h);
-    setTimeout(()=>h.remove(), 6000+Math.random()*2000);
-  }
-  setInterval(spawnHeart, 1200);
-  </script>
-  <noscript>
-    <div style="color: #ff69b4; background: #fff0f5; padding: 1em; margin: 2em auto; width: 60%; border-radius: 16px; border:2px solid #ffe6fa; box-shadow:0 0 24px #ffb6e6;">
-      This site is best experienced with JavaScript enabled. Some features may not work without it.<br>
-      <span style="font-size:2em;">(｡♥‿♥｡)</span>
-    </div>
-  </noscript>
-  <style>
-    body {
-      background: linear-gradient(135deg, #ffe6fa 0%, #ffb6e6 50%, #b6e6ff 100%) !important;
-    }
-    #sparkle-overlay, #heart-overlay {
-      pointer-events:none; position:fixed; left:0; top:0; width:100vw; height:100vh; z-index:100;
-    }
-    .sparkle {
-      position:absolute; width:18px; height:18px; background:radial-gradient(circle,#fff 60%,#ffb6e6 100%);
-      border-radius:50%; opacity:0.7; filter:blur(1px) drop-shadow(0 0 8px #fff6);
-      animation:sparkle-float 4s linear forwards;
-    }
-    @keyframes sparkle-float {
-      0%{transform:scale(0.7) translateY(0);opacity:0.7;}
-      80%{transform:scale(1.2) translateY(-40px);opacity:1;}
-      100%{transform:scale(0.7) translateY(-60px);opacity:0;}
-    }
-    .floating-heart {
-      position:absolute; font-size:2.2em; opacity:0.8; filter:drop-shadow(0 0 8px #ffb6e6);
-      animation:heart-float 6s linear forwards;
-    }
-    @keyframes heart-float {
-      0%{transform:scale(0.8) translateY(0);opacity:0.8;}
-      80%{transform:scale(1.2) translateY(-60px);opacity:1;}
-      100%{transform:scale(0.7) translateY(-120px);opacity:0;}
-    }
-    #carebear-mascot {
-      animation:floatBear 4s ease-in-out infinite alternate;
-      filter:drop-shadow(0 0 16px #fff6);
-      user-select:none;
-    }
-    @keyframes floatBear {
-      0%{transform:translateY(0);}
-      100%{transform:translateY(18px);}
-    }
-  </style>
 </body>
 </html>
